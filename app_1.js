@@ -1,9 +1,6 @@
 // Configuration
 const CONFIG = {
-    GITHUB_CLIENT_ID: 'Ov23livyhSSVaxVQczhY',
-    GITHUB_CLIENT_SECRET: '8129edcfd6c290f05821294c7395197df415b2e2',
-    GITHUB_SCOPES: 'read:user user:email public_repo',
-    GEMINI_API_KEY: 'AIzaSyDtPq9qfOdl2yT_tRC34nmhTCWk34p-ULI'
+    GITHUB_CLIENT_ID: '
 };
 
 // Authentication Service
